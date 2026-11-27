@@ -123,7 +123,7 @@ def build_pixel_table(sample, counts, municipalities):
     if len(unknown):
         raise ValueError(f"Códigos MapBiomas sem grupo analítico: {unknown.tolist()}")
 
-    table = counts[["sample_id", "n_pixels"]].copy()
+    table = counts.drop(columns="key").copy()
     table = table.merge(
         sample[["sample_id", "year", "CD_MUN", "peso", "pixel_area_km2", "area_km2"]].rename(
             columns={"area_km2": "area_fragmento_km2"}

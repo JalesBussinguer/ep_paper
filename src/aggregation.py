@@ -169,11 +169,13 @@ def aggregate_polygon_intersections(polygon_chunks, municipalities):
     return stats
 
 
-def iter_polygon_intersections(polygon_chunks, municipalities):
+def iter_polygon_intersections(polygon_chunks, municipalities, unit_id="CD_MUN"):
     """
     Gera, para cada bloco de polígonos PRODES, as interseções (polígono x
-    município recortado pelo Cerrado) com área positiva e a respectiva
-    geometria. Segue a mesma lógica de `aggregate_polygon_intersections`.
+    unidade, por padrão município recortado pelo Cerrado) com área positiva e a
+    respectiva geometria. Segue a mesma lógica de `aggregate_polygon_intersections`.
+    `unit_id` é a coluna de `municipalities` que identifica a unidade; a saída
+    traz essa coluna com o mesmo nome.
     """
     municipality_geometries = municipalities.geometry.reset_index(drop=True)
     for polygons in polygon_chunks:
@@ -194,7 +196,7 @@ def iter_polygon_intersections(polygon_chunks, municipalities):
 
         joined = gpd.sjoin(
             polygons,
-            municipalities[["CD_MUN", "geometry"]],
+            municipalities[[unit_id, "geometry"]],
             how="inner",
             predicate="intersects",
         )
@@ -217,7 +219,7 @@ def iter_polygon_intersections(polygon_chunks, municipalities):
 
         yield gpd.GeoDataFrame(
             {
-                "CD_MUN": joined["CD_MUN"].to_numpy()[positive],
+                unit_id: joined[unit_id].to_numpy()[positive],
                 "prodes_fid": joined["fid"].to_numpy()[positive],
                 "year": joined["year"].to_numpy()[positive].astype(int),
                 "area_km2": areas_km2[positive],
