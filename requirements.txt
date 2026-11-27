@@ -13,3 +13,4 @@ rasterio
 joblib
 pyarrow
 pytest
+pylandstats

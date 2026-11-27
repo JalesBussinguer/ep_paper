@@ -176,6 +176,24 @@ python -m src.visual_validation    # concordância PRODES × MapBiomas e prancha
   consta da legenda Col4 e é tratado como "sem dados"; a conferência em imagem
   de satélite é manual (`validacao_visual/amostra_validacao_visual.csv`).
 
+## Rodada de revisão (resposta ao parecer)
+
+Tudo grava em pastas novas (`output/revisao_parecer/bloco{N}/` e `output/paisagem/`);
+as saídas do manuscrito não são sobrescritas. Interpretador: ambiente conda
+`python_3135`. Cada bloco grava `versoes.json` (bibliotecas, sementes, CRS) e
+`decisoes.md`.
+
+| Bloco | Comando | O que faz |
+|---|---|---|
+| 1 | `python -m src.gi_review` | Gi* 2020-2025 e 2021-2025; FDR sobre o pseudo-p (p bilateral = 2·`p_sim`, pois o `esda` usa `alternative='directed'`); tabela de definições de hotspot; centro de gravidade em km; `rotulos_municipais.csv` |
+| 2 | `python -m src.run_block2 [definição ...]` | `pixel_analysis`, `revision_analyses` e `size_destination_analyses` para cada definição de `hotspot_definitions.DEFINITIONS`, com e sem a coorte 2020 |
+| 3 | `python -m src.hex_grid`, `python -m src.hex_gi` | grade de hexágonos de 100 e 625 km² (Albers) e Gi* em hexágonos × municípios (MAUP) |
+| 4 | `python -m src.landscape_metrics viability`, `... run 100`, `... run 625`, `python -m src.landscape_analysis` | PLAND, LPI e ED em 2019 e 2025; padronização direta pela perda de vegetação |
+| 5 | `python -m src.collection11_destinations extract` e `... tables` | destinos com a Coleção 11 (exige os rasters em `config.MAPBIOMAS_C11_DIR`) |
+
+Ordem: 1 → 2; `hex_grid` → `hex_gi` e métricas; 5 independe dos demais até as
+tabelas. Testes: `python -m pytest tests`.
+
 ## Saídas (pasta `output/`)
 
 - `municipios_hotspots_cerrado.geojson` / `.csv`: um registro por município
