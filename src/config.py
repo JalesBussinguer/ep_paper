@@ -103,6 +103,45 @@ CERRADO_BOUNDARY_COLUMNS = ["bioma", "cd_bioma"]
 GI_STAR_PERMUTATIONS = 999
 GI_STAR_SEED = 42
 
+# Rodada de revisão (resposta ao parecer): nada daqui sobrescreve as saídas
+# usadas no manuscrito; tudo vai para output/revisao_parecer/bloco{N}/.
+REVIEW_DIR = OUTPUT_DIR / "revisao_parecer"
+LANDSCAPE_DIR = OUTPUT_DIR / "paisagem"
+ANALYSIS_PERIODS = {"2020-2025": (2020, 2025), "2021-2025": (2021, 2025)}
+MAIN_PERIOD = "2021-2025"
+REVIEW_SUBPERIODS = {
+    "2020-2025": {"2020-2022": (2020, 2022), "2023-2025": (2023, 2025)},
+    "2021-2025": {"2021-2023": (2021, 2023), "2024-2025": (2024, 2025)},
+}
+FDR_Q_LEVELS = (0.10, 0.05, 0.01)
+
+# Projeção de área igual (Albers cônica, SIRGAS 2000). Qualquer Albers
+# preserva área; a string abaixo usa os parâmetros atribuídos ao IBGE e NÃO foi
+# conferida contra a definição oficial (não há EPSG correspondente no banco do
+# pyproj). A propriedade de área igual é verificada em src/hex_grid.py.
+EQUAL_AREA_CRS = (
+    "+proj=aea +lat_0=-12 +lon_0=-54 +lat_1=-2 +lat_2=-22 "
+    "+x_0=5000000 +y_0=10000000 +ellps=GRS80 +units=m +no_defs"
+)
+HEX_AREAS_KM2 = (100.0, 625.0)
+HEX_MIN_FRAC_BIOME = 0.90
+HEX_MIN_PLAND_2019 = 1.0
+HEX_MAX_NODATA_PCT = 5.0
+HEX_HOTSPOT_MUNICIPALITY_SHARE = 0.50
+LANDSCAPE_NATIVE_CODES = (1, 3, 4, 5, 6, 10, 11, 12, 13, 23, 29, 32, 49, 50)
+LANDSCAPE_NATIVE_CODES_STRICT = tuple(
+    code for code in LANDSCAPE_NATIVE_CODES if code not in (23, 29, 32)
+)
+LANDSCAPE_NODATA_CODES = (0, 27, 91)
+LANDSCAPE_BOOT = 1999
+LANDSCAPE_PERMUTATIONS = 1999
+LANDSCAPE_SEED = 20261126
+
+# Coleção 11 (30 m) do MapBiomas; os rasters ficam fora do repositório.
+MAPBIOMAS_C11_DIR = Path(r"H:\mapbiomas_c11")
+MAPBIOMAS_C11_YEARS = tuple(range(2021, 2026))
+MAPBIOMAS_C11_RASTER_PATTERN = "mapbiomas_collection110_integration_v1-classification_{year}.tif"
+
 # Níveis de confiança (bilateral) usados para classificar os municípios em
 # hot spots / cold spots, seguindo a mesma lógica do "Gi_Bin" do ArcGIS (ver
 # seção "How Hot Spot Analysis works" da documentação da Esri).

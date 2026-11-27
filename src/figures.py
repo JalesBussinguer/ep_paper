@@ -518,12 +518,13 @@ def fig_typology():
     ax = axes[1]
     labels = ["Control", "Hot spot\n90%", "Hot spot\n95%", "Hot spot\n99%"]
     colors = [CONTROL_COLOR, "#FDBB84", "#EF6548", "#B2182B"]
-    levels_used = levels.loc[[0.0, 90.0, 95.0, 99.0]]
+    levels_used = levels.reindex([0.0, 90.0, 95.0, 99.0])
     values = levels_used["participacao_pct"].to_numpy()
     low, high = levels_used["ic95_inf"].to_numpy(), levels_used["ic95_sup"].to_numpy()
     ax.bar(np.arange(4), values, 0.6, color=colors, yerr=[values - low, high - values], capsize=3, error_kw=dict(lw=0.9))
     for x, value in enumerate(values):
-        ax.text(x, high[x] + 1.2, en_number(value, 1), ha="center", fontsize=8)
+        if np.isfinite(value):
+            ax.text(x, high[x] + 1.2, en_number(value, 1), ha="center", fontsize=8)
     ax.set_xticks(np.arange(4))
     ax.set_xticklabels(labels)
     ax.set_ylabel("Conversion in detection year (%)")

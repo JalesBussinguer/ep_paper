@@ -72,16 +72,21 @@ def group_lookup():
 def load_inputs():
     sample = pd.read_csv(config.SAMPLE_TABLE_PATH, dtype={"CD_MUN": "string"})
     counts = pd.read_csv(config.SAMPLE_PIXEL_COUNTS_PATH, dtype={"key": "uint64"})
+    wanted = {"CD_MUN", "NM_MUN", "SIGLA_UF", "NM_UF", "gi_bin", "gi_bin_pct", "grupo_definicao"}
     municipalities = pd.read_csv(
         config.HOTSPOT_CSV_PATH,
         dtype={"CD_MUN": "string"},
-        usecols=["CD_MUN", "NM_MUN", "SIGLA_UF", "NM_UF", "gi_bin", "gi_bin_pct"],
+        usecols=lambda column: column in wanted,
     )
     return sample, counts, municipalities
 
 
 def classify_municipalities(municipalities):
-    """Define hotspot (em qualquer variável/nível), nível máximo e status."""
+    """
+    Define hotspot (em qualquer variável/nível), nível máximo e status. Se a
+    tabela trouxer `grupo_definicao` (Hotspot, Controle ou Excluído), ela define o
+    grupo, o que permite usar outras definições de hotspot sem mudar o restante.
+    """
     result = municipalities.copy()
 
     def level(label):
@@ -105,6 +110,8 @@ def classify_municipalities(municipalities):
         ["Hotspot", "Cold spot"],
         default="Não significante",
     )
+    if "grupo_definicao" in result.columns:
+        result["grupo"] = result["grupo_definicao"]
     return result
 
 
@@ -118,7 +125,9 @@ def build_pixel_table(sample, counts, municipalities):
 
     table = counts[["sample_id", "n_pixels"]].copy()
     table = table.merge(
-        sample[["sample_id", "year", "CD_MUN", "peso", "pixel_area_km2"]],
+        sample[["sample_id", "year", "CD_MUN", "peso", "pixel_area_km2", "area_km2"]].rename(
+            columns={"area_km2": "area_fragmento_km2"}
+        ),
         on="sample_id",
         validate="many_to_one",
     )
@@ -127,6 +136,9 @@ def build_pixel_table(sample, counts, municipalities):
         raise ValueError("Municípios da amostra sem classificação Gi*")
     table["area_km2"] = table["n_pixels"] * table["pixel_area_km2"]
     table["area_w"] = table["area_km2"] * table["peso"]
+    keep = (table["grupo"] != "Excluído").to_numpy()
+    if not keep.all():
+        table, classes = table[keep], classes[keep]
     return table.reset_index(drop=True), classes
 
 
@@ -581,6 +593,7 @@ def main():
         config.REFINED_DIR / "_trajetorias_pixel.parquet", index=False
     )
     logger.info("Análise por pixel concluída")
+    return table, classes, municipalities
 
 
 if __name__ == "__main__":
