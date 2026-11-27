@@ -1,0 +1,2 @@
+n_municipios_hotspot,n_municipios_controle,v_cramer,v_cramer_ic95_inf,v_cramer_ic95_sup,p_permutacao_municipios,qui2_kish,gl,p_qui2_kish,n_efetivo_kish,coorte_excluida,anos_incluidos
+335,552,0.08684664274476626,0.06348702964707759,0.11400946642012007,0.0004997501249375312,867.9989880917839,5,2.241363911773853e-185,115083.52344250021,2020,2021-2024

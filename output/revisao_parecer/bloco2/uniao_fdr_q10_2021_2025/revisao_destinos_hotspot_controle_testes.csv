@@ -1,0 +1,2 @@
+n_municipios_hotspot,n_municipios_controle,v_cramer,v_cramer_ic95_inf,v_cramer_ic95_sup,p_permutacao_municipios,qui2_kish,gl,p_qui2_kish,n_efetivo_kish
+147,1013,0.23691302700237446,0.16588094029834982,0.2990645854997285,0.0004997501249375312,6311.241071295933,3,0.0,112444.15520340006

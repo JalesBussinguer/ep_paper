@@ -10,3 +10,17 @@ output/*
 !output/refinamento/
 output/refinamento/*
 !output/refinamento/figuras/
+
+# Rodada de revisão (resposta ao parecer): resultados versionados para envio.
+# Ficam de fora os intermediários regeneráveis e pesados (parquet, peças
+# hexágono∩município > 100 MB, caches e logs).
+!output/revisao_parecer/
+!output/revisao_parecer/**/*.csv
+!output/revisao_parecer/**/*.csv.gz
+!output/paisagem/
+!output/paisagem/**/*.csv
+!output/paisagem/hex_celulas_*.gpkg
+output/paisagem/cache_metricas_*/
+output/paisagem/hex_pecas_*.gpkg
+output/**/*.log
+output/**/*.parquet

@@ -192,7 +192,8 @@ as saídas do manuscrito não são sobrescritas. Interpretador: ambiente conda
 | 5 | `python -m src.collection11_destinations extract` e `... tables` | destinos com a Coleção 11 (exige os rasters em `config.MAPBIOMAS_C11_DIR`) |
 
 Ordem: 1 → 2; `hex_grid` → `hex_gi` e métricas; 5 independe dos demais até as
-tabelas. Testes: `python -m pytest tests`.
+tabelas. Testes: `python -m pytest tests`. Panorama dos resultados e mapa das
+pastas versionadas: [docs/resultados_revisao.md](docs/resultados_revisao.md).
 
 ## Saídas (pasta `output/`)
 

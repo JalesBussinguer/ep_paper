@@ -1,0 +1,59 @@
+tamanho_km2,grao_m,variante,comparacao,frac_mun_min,filtro,n_celulas_restantes,n_excluidas
+100.0,10,10m_n8_nativa,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",18721,0
+100.0,10,10m_n8_nativa,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,18699,22
+100.0,10,10m_n8_nativa,hotspot_controle,0.0,NoData ≤ 5.0%,18699,0
+100.0,10,10m_n8_nativa,hotspot_controle,0.0,município com rótulo no grupo da comparação,18699,0
+100.0,10,10m_n8_nativa,nucleo_nunca,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",18721,0
+100.0,10,10m_n8_nativa,nucleo_nunca,0.0,PLAND 2019 ≥ 1.0%,18699,22
+100.0,10,10m_n8_nativa,nucleo_nunca,0.0,NoData ≤ 5.0%,18699,0
+100.0,10,10m_n8_nativa,nucleo_nunca,0.0,município com rótulo no grupo da comparação,14573,4126
+100.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",18721,0
+100.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,PLAND 2019 ≥ 1.0%,18699,22
+100.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,NoData ≤ 5.0%,18699,0
+100.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,município com rótulo no grupo da comparação,18699,0
+100.0,10,10m_n4_nativa,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",18721,0
+100.0,10,10m_n4_nativa,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,18699,22
+100.0,10,10m_n4_nativa,hotspot_controle,0.0,NoData ≤ 5.0%,18699,0
+100.0,10,10m_n4_nativa,hotspot_controle,0.0,município com rótulo no grupo da comparação,18699,0
+100.0,10,10m_n8_estrita,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",18721,0
+100.0,10,10m_n8_estrita,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,18697,24
+100.0,10,10m_n8_estrita,hotspot_controle,0.0,NoData ≤ 5.0%,18697,0
+100.0,10,10m_n8_estrita,hotspot_controle,0.0,município com rótulo no grupo da comparação,18697,0
+100.0,30,30m_n8_nativa,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",18721,0
+100.0,30,30m_n8_nativa,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,18699,22
+100.0,30,30m_n8_nativa,hotspot_controle,0.0,NoData ≤ 5.0%,18699,0
+100.0,30,30m_n8_nativa,hotspot_controle,0.0,município com rótulo no grupo da comparação,18699,0
+100.0,10,10m_n8_nativa,hotspot_controle,0.9,"filtro de bioma (frac_bioma ≥ 0,90)",18721,0
+100.0,10,10m_n8_nativa,hotspot_controle,0.9,PLAND 2019 ≥ 1.0%,18699,22
+100.0,10,10m_n8_nativa,hotspot_controle,0.9,NoData ≤ 5.0%,18699,0
+100.0,10,10m_n8_nativa,hotspot_controle,0.9,frac_mun_principal ≥ 0.9,12315,6384
+100.0,10,10m_n8_nativa,hotspot_controle,0.9,município com rótulo no grupo da comparação,12315,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",2838,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,2838,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.0,NoData ≤ 5.0%,2838,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.0,município com rótulo no grupo da comparação,2838,0
+625.0,10,10m_n8_nativa,nucleo_nunca,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",2838,0
+625.0,10,10m_n8_nativa,nucleo_nunca,0.0,PLAND 2019 ≥ 1.0%,2838,0
+625.0,10,10m_n8_nativa,nucleo_nunca,0.0,NoData ≤ 5.0%,2838,0
+625.0,10,10m_n8_nativa,nucleo_nunca,0.0,município com rótulo no grupo da comparação,2213,625
+625.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",2838,0
+625.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,PLAND 2019 ≥ 1.0%,2838,0
+625.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,NoData ≤ 5.0%,2838,0
+625.0,10,10m_n8_nativa,hotspot_controle_atual,0.0,município com rótulo no grupo da comparação,2838,0
+625.0,10,10m_n4_nativa,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",2838,0
+625.0,10,10m_n4_nativa,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,2838,0
+625.0,10,10m_n4_nativa,hotspot_controle,0.0,NoData ≤ 5.0%,2838,0
+625.0,10,10m_n4_nativa,hotspot_controle,0.0,município com rótulo no grupo da comparação,2838,0
+625.0,10,10m_n8_estrita,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",2838,0
+625.0,10,10m_n8_estrita,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,2838,0
+625.0,10,10m_n8_estrita,hotspot_controle,0.0,NoData ≤ 5.0%,2838,0
+625.0,10,10m_n8_estrita,hotspot_controle,0.0,município com rótulo no grupo da comparação,2838,0
+625.0,30,30m_n8_nativa,hotspot_controle,0.0,"filtro de bioma (frac_bioma ≥ 0,90)",2838,0
+625.0,30,30m_n8_nativa,hotspot_controle,0.0,PLAND 2019 ≥ 1.0%,2838,0
+625.0,30,30m_n8_nativa,hotspot_controle,0.0,NoData ≤ 5.0%,2838,0
+625.0,30,30m_n8_nativa,hotspot_controle,0.0,município com rótulo no grupo da comparação,2838,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.9,"filtro de bioma (frac_bioma ≥ 0,90)",2838,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.9,PLAND 2019 ≥ 1.0%,2838,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.9,NoData ≤ 5.0%,2838,0
+625.0,10,10m_n8_nativa,hotspot_controle,0.9,frac_mun_principal ≥ 0.9,928,1910
+625.0,10,10m_n8_nativa,hotspot_controle,0.9,município com rótulo no grupo da comparação,928,0

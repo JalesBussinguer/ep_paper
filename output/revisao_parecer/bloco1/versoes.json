@@ -1,0 +1,49 @@
+{
+  "gerado_em": "2026-11-27T13:15:44",
+  "python": "3.13.5",
+  "bibliotecas": {
+    "esda": "2.10.0",
+    "libpysal": "4.15.0",
+    "geopandas": "1.1.4",
+    "shapely": "2.1.2",
+    "pyproj": "3.7.2",
+    "rasterio": "1.5.0",
+    "pandas": "2.3.1",
+    "numpy": "2.3.2",
+    "scipy": "1.16.1",
+    "pylandstats": null
+  },
+  "dados": {
+    "PRODES Cerrado": {
+      "versao": "",
+      "data_download": "",
+      "origem": ""
+    },
+    "MapBiomas Coleção 4 (10 m)": {
+      "versao": "",
+      "data_download": "",
+      "origem": ""
+    },
+    "MapBiomas Coleção 11 (30 m)": {
+      "versao": "",
+      "data_download": "",
+      "origem": ""
+    },
+    "Malha municipal IBGE": {
+      "versao": "",
+      "data_download": "",
+      "origem": ""
+    },
+    "Limite do bioma Cerrado": {
+      "versao": "",
+      "data_download": "",
+      "origem": ""
+    }
+  },
+  "equal_area_crs": "+proj=aea +lat_0=-12 +lon_0=-54 +lat_1=-2 +lat_2=-22 +x_0=5000000 +y_0=10000000 +ellps=GRS80 +units=m +no_defs",
+  "seeds": {
+    "GI_STAR_SEED": 42,
+    "SAMPLE_SEED": 20260101,
+    "LANDSCAPE_SEED": 20261126
+  }
+}

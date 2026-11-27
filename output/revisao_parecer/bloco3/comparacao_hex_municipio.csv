@@ -1,0 +1,33 @@
+grade,periodo,definicao_hexagono,descricao,referencia_municipal,n_hexagonos_hotspot,pct_area_em_hexagonos_hotspot_do_filtro,pct_area_em_hexagonos_hotspot_do_bioma,n_municipios_hotspot,pct_area_em_municipios_hotspot,limiar_share_municipio,n_municipios_hotspot_por_hexagono,jaccard_municipios
+100km2,2020-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (união Ai∪Pi),2954,43.574858077002844,41.95840349043052,348,66.91280043590474,0.5,179,0.4720670391061452
+100km2,2020-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (só área),2954,43.574858077002844,41.95840349043052,220,58.066491966200346,0.5,179,0.40492957746478875
+100km2,2020-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (união Ai∪Pi),825,16.54070454695959,15.927109944245748,147,35.56877582071203,0.5,26,0.13071895424836602
+100km2,2020-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (só área),825,16.54070454695959,15.927109944245748,37,15.084187913245321,0.5,26,0.06779661016949153
+100km2,2020-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (união Ai∪Pi),393,9.400211597341897,9.051500991688933,69,19.77452164832267,0.5,9,0.05405405405405406
+100km2,2020-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (só área),393,9.400211597341897,9.051500991688933,22,9.407584820642205,0.5,9,0.0
+100km2,2020-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (união Ai∪Pi),0,0.0,0.0,0,0.0,0.5,0,
+100km2,2020-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (só área),0,0.0,0.0,0,0.0,0.5,0,
+100km2,2021-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (união Ai∪Pi),2427,52.59554008885449,50.9151030839318,279,72.8401056968363,0.5,129,0.43661971830985913
+100km2,2021-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (só área),2427,52.59554008885449,50.9151030839318,166,63.05849311618959,0.5,129,0.49746192893401014
+100km2,2021-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (união Ai∪Pi),670,20.88013787276574,20.21301369664726,147,53.453706917599035,0.5,20,0.12080536912751678
+100km2,2021-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (só área),670,20.88013787276574,20.21301369664726,48,24.46970335137602,0.5,20,0.11475409836065574
+100km2,2021-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (união Ai∪Pi),325,13.043157222679294,12.626425993738843,84,35.178517476689045,0.5,7,0.02247191011235955
+100km2,2021-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (só área),325,13.043157222679294,12.626425993738843,29,15.230344844650759,0.5,7,0.0
+100km2,2021-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (união Ai∪Pi),0,0.0,0.0,0,0.0,0.5,0,
+100km2,2021-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (só área),0,0.0,0.0,0,0.0,0.5,0,
+625km2,2020-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (união Ai∪Pi),553,45.26442520143553,42.04203859941917,348,66.91280043590474,0.5,177,0.4914772727272727
+625km2,2020-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (só área),553,45.26442520143553,42.04203859941917,220,58.066491966200346,0.5,177,0.4229390681003584
+625km2,2020-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (união Ai∪Pi),233,21.593674980183895,20.05641545165168,147,35.56877582071203,0.5,47,0.2597402597402597
+625km2,2020-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (só área),233,21.593674980183895,20.05641545165168,37,15.084187913245321,0.5,47,0.12
+625km2,2020-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (união Ai∪Pi),83,8.663205486237503,8.046469558074628,69,19.77452164832267,0.5,11,0.08108108108108109
+625km2,2020-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (só área),83,8.663205486237503,8.046469558074628,22,9.407584820642205,0.5,11,0.03125
+625km2,2020-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (união Ai∪Pi),0,0.0,0.0,0,0.0,0.5,0,
+625km2,2020-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (só área),0,0.0,0.0,0,0.0,0.5,0,
+625km2,2021-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (união Ai∪Pi),509,56.997465267484806,53.48213055828509,279,72.8401056968363,0.5,134,0.4697508896797153
+625km2,2021-2025,sem_fdr,"Gi* hexágono, qualquer nível, sem FDR",Gi* municipal (só área),509,56.997465267484806,53.48213055828509,166,63.05849311618959,0.5,134,0.5384615384615384
+625km2,2021-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (união Ai∪Pi),265,34.0419736998526,31.94242539265756,147,53.453706917599035,0.5,54,0.3051948051948052
+625km2,2021-2025,fdr_q10,"Gi* hexágono, FDR pseudo-p q ≤ 0,10",Gi* municipal (só área),265,34.0419736998526,31.94242539265756,48,24.46970335137602,0.5,54,0.1724137931034483
+625km2,2021-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (união Ai∪Pi),97,14.636504603941434,13.733794063847496,84,35.178517476689045,0.5,10,0.08045977011494253
+625km2,2021-2025,fdr_q05,"Gi* hexágono, FDR pseudo-p q ≤ 0,05",Gi* municipal (só área),97,14.636504603941434,13.733794063847496,29,15.230344844650759,0.5,10,0.05405405405405406
+625km2,2021-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (união Ai∪Pi),0,0.0,0.0,0,0.0,0.5,0,
+625km2,2021-2025,fdr_q01,"Gi* hexágono, FDR pseudo-p q ≤ 0,01",Gi* municipal (só área),0,0.0,0.0,0,0.0,0.5,0,

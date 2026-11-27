@@ -1,0 +1,163 @@
+intervalo,escopo,grupo_origem,grupo_destino,area_estimada_km2,participacao_pct
+pré-evento (t-1) → detecção (t),Todos,Vegetação natural,Vegetação natural,19974.78189822857,24.58886518910902
+pré-evento (t-1) → detecção (t),Todos,Vegetação natural,Uso antrópico,28734.191588352936,35.371658468355996
+pré-evento (t-1) → detecção (t),Todos,Vegetação natural,Superfície não vegetada,568.5116899589657,0.6998352910212882
+pré-evento (t-1) → detecção (t),Todos,Vegetação natural,Água,22.373090462130047,0.027541172065855886
+pré-evento (t-1) → detecção (t),Todos,Vegetação natural,Sem dados,0.808624219286917,0.0009954127167945614
+pré-evento (t-1) → detecção (t),Todos,Uso antrópico,Vegetação natural,219.18638617378434,0.26981743922786633
+pré-evento (t-1) → detecção (t),Todos,Uso antrópico,Uso antrópico,31014.32145883294,38.17848791383121
+pré-evento (t-1) → detecção (t),Todos,Uso antrópico,Superfície não vegetada,245.3235548605203,0.30199217437829856
+pré-evento (t-1) → detecção (t),Todos,Uso antrópico,Água,13.20912057389161,0.016260367032438598
+pré-evento (t-1) → detecção (t),Todos,Superfície não vegetada,Vegetação natural,6.401805010028388,0.007880592697360597
+pré-evento (t-1) → detecção (t),Todos,Superfície não vegetada,Uso antrópico,79.5287534622994,0.09789953189505358
+pré-evento (t-1) → detecção (t),Todos,Superfície não vegetada,Superfície não vegetada,316.60012131612245,0.389733301798308
+pré-evento (t-1) → detecção (t),Todos,Superfície não vegetada,Água,0.6305757502892693,0.000776235865521974
+pré-evento (t-1) → detecção (t),Todos,Água,Vegetação natural,2.0283435727615644,0.002496881664187427
+pré-evento (t-1) → detecção (t),Todos,Água,Uso antrópico,3.4017428172134387,0.004187529854726427
+pré-evento (t-1) → detecção (t),Todos,Água,Superfície não vegetada,0.3161785999078779,0.0003892144108720162
+pré-evento (t-1) → detecção (t),Todos,Água,Água,32.37743532363,0.039856474849041396
+pré-evento (t-1) → detecção (t),Todos,Sem dados,Sem dados,1.0778344063150813,0.0013268092261580705
+pré-evento (t-1) → detecção (t),Hotspot,Vegetação natural,Vegetação natural,5507.6833283332135,26.025734419977695
+pré-evento (t-1) → detecção (t),Hotspot,Vegetação natural,Uso antrópico,10771.218572201406,50.89778355584595
+pré-evento (t-1) → detecção (t),Hotspot,Vegetação natural,Superfície não vegetada,160.88530188552068,0.7602394490275923
+pré-evento (t-1) → detecção (t),Hotspot,Vegetação natural,Água,2.8117802534567877,0.013286647354496674
+pré-evento (t-1) → detecção (t),Hotspot,Uso antrópico,Vegetação natural,35.16064149662133,0.16614635647617096
+pré-evento (t-1) → detecção (t),Hotspot,Uso antrópico,Uso antrópico,4531.565514054479,21.413235573803924
+pré-evento (t-1) → detecção (t),Hotspot,Uso antrópico,Superfície não vegetada,69.2717995480531,0.32733353578212276
+pré-evento (t-1) → detecção (t),Hotspot,Uso antrópico,Água,0.8231346260621707,0.003889599654282382
+pré-evento (t-1) → detecção (t),Hotspot,Superfície não vegetada,Vegetação natural,1.8790631536334717,0.008879232098049883
+pré-evento (t-1) → detecção (t),Hotspot,Superfície não vegetada,Uso antrópico,16.184098331893892,0.0764755378810319
+pré-evento (t-1) → detecção (t),Hotspot,Superfície não vegetada,Superfície não vegetada,62.4535547023859,0.2951149387813003
+pré-evento (t-1) → detecção (t),Hotspot,Superfície não vegetada,Água,0.004606750088466597,2.1768509043515374e-05
+pré-evento (t-1) → detecção (t),Hotspot,Água,Vegetação natural,0.1525748121910859,0.0007209694720166272
+pré-evento (t-1) → detecção (t),Hotspot,Água,Uso antrópico,0.2960576844739838,0.0013989763408284498
+pré-evento (t-1) → detecção (t),Hotspot,Água,Superfície não vegetada,0.023061793661909698,0.00010897505926050124
+pré-evento (t-1) → detecção (t),Hotspot,Água,Água,2.038042224276442,0.009630463936235643
+pré-evento (t-1) → detecção (t),Controle,Vegetação natural,Vegetação natural,14467.09856989536,24.082683248786907
+pré-evento (t-1) → detecção (t),Controle,Vegetação natural,Uso antrópico,17962.97301615153,29.902097318578832
+pré-evento (t-1) → detecção (t),Controle,Vegetação natural,Superfície não vegetada,407.626388073445,0.6785560449728013
+pré-evento (t-1) → detecção (t),Controle,Vegetação natural,Água,19.56131020867326,0.03256277237697339
+pré-evento (t-1) → detecção (t),Controle,Vegetação natural,Sem dados,0.808624219286917,0.0013460778501162367
+pré-evento (t-1) → detecção (t),Controle,Uso antrópico,Vegetação natural,184.025744677163,0.30633880714025613
+pré-evento (t-1) → detecção (t),Controle,Uso antrópico,Uso antrópico,26482.755944778462,44.08457023305131
+pré-evento (t-1) → detecção (t),Controle,Uso antrópico,Superfície não vegetada,176.05175531246718,0.2930648905237777
+pré-evento (t-1) → detecção (t),Controle,Uso antrópico,Água,12.38598594782944,0.020618355150092794
+pré-evento (t-1) → detecção (t),Controle,Superfície não vegetada,Vegetação natural,4.522741856394917,0.007528790864136421
+pré-evento (t-1) → detecção (t),Controle,Superfície não vegetada,Uso antrópico,63.34465513040551,0.10544680107341209
+pré-evento (t-1) → detecção (t),Controle,Superfície não vegetada,Superfície não vegetada,254.14656661373655,0.4230655672217217
+pré-evento (t-1) → detecção (t),Controle,Superfície não vegetada,Água,0.6259690002008027,0.0010420204910171421
+pré-evento (t-1) → detecção (t),Controle,Água,Vegetação natural,1.8757687605704785,0.00312250204770086
+pré-evento (t-1) → detecção (t),Controle,Água,Uso antrópico,3.105685132739455,0.005169884684263403
+pré-evento (t-1) → detecção (t),Controle,Água,Superfície não vegetada,0.2931168062459682,0.00048793745101086665
+pré-evento (t-1) → detecção (t),Controle,Água,Água,30.33939309935356,0.05050452863386054
+pré-evento (t-1) → detecção (t),Controle,Sem dados,Sem dados,1.0778344063150813,0.001794219101813871
+detecção (t) → pós-evento (t+1),Todos,Vegetação natural,Vegetação natural,15550.672258939685,20.992486848046337
+detecção (t) → pós-evento (t+1),Todos,Vegetação natural,Uso antrópico,3436.238781754522,4.638718907554616
+detecção (t) → pós-evento (t+1),Todos,Vegetação natural,Superfície não vegetada,136.6172343905509,0.18442517779328804
+detecção (t) → pós-evento (t+1),Todos,Vegetação natural,Água,12.774850935133557,0.01724529240768843
+detecção (t) → pós-evento (t+1),Todos,Vegetação natural,Sem dados,0.11889813767849527,0.00016050544631844753
+detecção (t) → pós-evento (t+1),Todos,Uso antrópico,Vegetação natural,320.4557901001953,0.4325963435562326
+detecção (t) → pós-evento (t+1),Todos,Uso antrópico,Uso antrópico,53252.97754148994,71.88836675638736
+detecção (t) → pós-evento (t+1),Todos,Uso antrópico,Superfície não vegetada,467.4914677389993,0.6310858028946699
+detecção (t) → pós-evento (t+1),Todos,Uso antrópico,Água,15.7129062592764,0.021211493143186832
+detecção (t) → pós-evento (t+1),Todos,Superfície não vegetada,Vegetação natural,8.84448793982816,0.011939535067225882
+detecção (t) → pós-evento (t+1),Todos,Superfície não vegetada,Uso antrópico,81.49889860348054,0.11001868784677749
+detecção (t) → pós-evento (t+1),Todos,Superfície não vegetada,Superfície não vegetada,727.9240911220907,0.9826544251469225
+detecção (t) → pós-evento (t+1),Todos,Superfície não vegetada,Água,1.1854111127097462,0.0016002348180659345
+detecção (t) → pós-evento (t+1),Todos,Superfície não vegetada,Sem dados,0.0006417999055542146,8.663918737454557e-07
+detecção (t) → pós-evento (t+1),Todos,Água,Vegetação natural,1.834018286630476,0.0024758161010713688
+detecção (t) → pós-evento (t+1),Todos,Água,Uso antrópico,8.272655222842022,0.011167594755532077
+detecção (t) → pós-evento (t+1),Todos,Água,Superfície não vegetada,0.34650760571016803,0.0004677647521917941
+detecção (t) → pós-evento (t+1),Todos,Água,Água,52.4699607419947,0.07083134043678539
+detecção (t) → pós-evento (t+1),Todos,Sem dados,Vegetação natural,0.009640558100060325,1.3014182650978338e-05
+detecção (t) → pós-evento (t+1),Todos,Sem dados,Sem dados,1.876818067501938,0.0025335932712208407
+detecção (t) → pós-evento (t+1),Hotspot,Vegetação natural,Vegetação natural,4019.823432222826,21.42121602110178
+detecção (t) → pós-evento (t+1),Hotspot,Vegetação natural,Uso antrópico,998.8069557070457,5.3225371517744975
+detecção (t) → pós-evento (t+1),Hotspot,Vegetação natural,Superfície não vegetada,57.05535420657421,0.30404197801883853
+detecção (t) → pós-evento (t+1),Hotspot,Vegetação natural,Água,0.8113989858995808,0.004323859803624919
+detecção (t) → pós-evento (t+1),Hotspot,Uso antrópico,Vegetação natural,58.88297752157459,0.31378119032403584
+detecção (t) → pós-evento (t+1),Hotspot,Uso antrópico,Uso antrópico,13243.750913060856,70.57455483348572
+detecção (t) → pós-evento (t+1),Hotspot,Uso antrópico,Superfície não vegetada,175.37002165814204,0.9345283893444705
+detecção (t) → pós-evento (t+1),Hotspot,Uso antrópico,Água,2.068303103081548,0.011021769566561661
+detecção (t) → pós-evento (t+1),Hotspot,Superfície não vegetada,Vegetação natural,2.262248617089269,0.01205528479973838
+detecção (t) → pós-evento (t+1),Hotspot,Superfície não vegetada,Uso antrópico,14.480092222986075,0.0771628875605964
+detecção (t) → pós-evento (t+1),Hotspot,Superfície não vegetada,Superfície não vegetada,187.94972423757113,1.001564300492974
+detecção (t) → pós-evento (t+1),Hotspot,Superfície não vegetada,Água,0.027298394219925352,0.0001454702698946312
+detecção (t) → pós-evento (t+1),Hotspot,Água,Vegetação natural,0.08391044410037674,0.00044714992581323883
+detecção (t) → pós-evento (t+1),Hotspot,Água,Uso antrópico,1.0282115400701273,0.005479231087284988
+detecção (t) → pós-evento (t+1),Hotspot,Água,Superfície não vegetada,0.03247065944874902,0.0001730327269659854
+detecção (t) → pós-evento (t+1),Hotspot,Água,Água,3.184046689557654,0.016967449717206314
+detecção (t) → pós-evento (t+1),Controle,Vegetação natural,Vegetação natural,11530.848826716858,20.84703178497489
+detecção (t) → pós-evento (t+1),Controle,Vegetação natural,Uso antrópico,2437.431826047476,4.406719705975801
+detecção (t) → pós-evento (t+1),Controle,Vegetação natural,Superfície não vegetada,79.5618801839767,0.14384275346882527
+detecção (t) → pós-evento (t+1),Controle,Vegetação natural,Água,11.963451949233976,0.021629150359324598
+detecção (t) → pós-evento (t+1),Controle,Vegetação natural,Sem dados,0.11889813767849527,0.00021496017271641367
+detecção (t) → pós-evento (t+1),Controle,Uso antrópico,Vegetação natural,261.5728125786207,0.472906792887372
+detecção (t) → pós-evento (t+1),Controle,Uso antrópico,Uso antrópico,40009.22662842908,72.3341040845653
+detecção (t) → pós-evento (t+1),Controle,Uso antrópico,Superfície não vegetada,292.12144608085725,0.5281367541139127
+detecção (t) → pós-evento (t+1),Controle,Uso antrópico,Água,13.644603156194853,0.024668563430603332
+detecção (t) → pós-evento (t+1),Controle,Superfície não vegetada,Vegetação natural,6.58223932273889,0.011900264624015498
+detecção (t) → pós-evento (t+1),Controle,Superfície não vegetada,Uso antrópico,67.01880638049447,0.1211656841401025
+detecção (t) → pós-evento (t+1),Controle,Superfície não vegetada,Superfície não vegetada,539.9743668845196,0.9762388665985489
+detecção (t) → pós-evento (t+1),Controle,Superfície não vegetada,Água,1.1581127184898208,0.00209379318173016
+detecção (t) → pós-evento (t+1),Controle,Superfície não vegetada,Sem dados,0.0006417999055542146,1.1603328802370686e-06
+detecção (t) → pós-evento (t+1),Controle,Água,Vegetação natural,1.750107842530099,0.0031640822257442552
+detecção (t) → pós-evento (t+1),Controle,Água,Uso antrópico,7.244443682771895,0.013097487443359986
+detecção (t) → pós-evento (t+1),Controle,Água,Superfície não vegetada,0.31403694626141904,0.0005677585664985503
+detecção (t) → pós-evento (t+1),Controle,Água,Água,49.28591405243704,0.08910575728146482
+detecção (t) → pós-evento (t+1),Controle,Sem dados,Vegetação natural,0.009640558100060325,1.742950793624083e-05
+detecção (t) → pós-evento (t+1),Controle,Sem dados,Sem dados,1.876818067501938,0.0033931661489805774
+pré-evento (t-1) → pós-evento (t+1),Todos,Vegetação natural,Vegetação natural,15392.687678522423,20.77921701820365
+pré-evento (t-1) → pós-evento (t+1),Todos,Vegetação natural,Uso antrópico,27983.684556800144,37.776317334499545
+pré-evento (t-1) → pós-evento (t+1),Todos,Vegetação natural,Superfície não vegetada,858.6223358126539,1.1590893172881365
+pré-evento (t-1) → pós-evento (t+1),Todos,Vegetação natural,Água,34.51308134989164,0.04659061642217096
+pré-evento (t-1) → pós-evento (t+1),Todos,Vegetação natural,Sem dados,0.9281641568709664,0.0012529666583861448
+pré-evento (t-1) → pós-evento (t+1),Todos,Uso antrópico,Vegetação natural,471.959760372761,0.6371177333980951
+pré-evento (t-1) → pós-evento (t+1),Todos,Uso antrópico,Uso antrópico,28645.227957315936,38.669361757499075
+pré-evento (t-1) → pós-evento (t+1),Todos,Uso antrópico,Superfície não vegetada,239.6806477863668,0.3235546838493786
+pré-evento (t-1) → pós-evento (t+1),Todos,Uso antrópico,Água,17.568927569742613,0.023717012023713503
+pré-evento (t-1) → pós-evento (t+1),Todos,Superfície não vegetada,Vegetação natural,14.038436474373162,0.018951058073132247
+pré-evento (t-1) → pós-evento (t+1),Todos,Superfície não vegetada,Uso antrópico,144.5267125597572,0.19510250502886917
+pré-evento (t-1) → pós-evento (t+1),Todos,Superfície não vegetada,Superfície não vegetada,233.65395853592423,0.3154190101807083
+pré-evento (t-1) → pós-evento (t+1),Todos,Superfície não vegetada,Água,1.6542711405233155,0.002233168096033565
+pré-evento (t-1) → pós-evento (t+1),Todos,Água,Vegetação natural,3.120679896780746,0.004212733095990233
+pré-evento (t-1) → pós-evento (t+1),Todos,Água,Uso antrópico,5.548650394946133,0.007490349516777478
+pré-evento (t-1) → pós-evento (t+1),Todos,Água,Superfície não vegetada,0.4223587224061497,0.0005701592688490819
+pré-evento (t-1) → pós-evento (t+1),Todos,Água,Água,28.406848988956828,0.03834756426380856
+pré-evento (t-1) → pós-evento (t+1),Todos,Sem dados,Vegetação natural,0.009640558100060325,1.3014182650978338e-05
+pré-evento (t-1) → pós-evento (t+1),Todos,Sem dados,Sem dados,1.0681938482150208,0.0014419984510268885
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Vegetação natural,Vegetação natural,3998.041852610373,21.30514427565669
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Vegetação natural,Uso antrópico,10292.818407677212,54.84934607063223
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Vegetação natural,Superfície não vegetada,319.4136407926335,1.7021216764543536
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Vegetação natural,Água,2.957801204382966,0.015761811336953865
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Uso antrópico,Vegetação natural,78.9640780392885,0.42079126163295
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Uso antrópico,Uso antrópico,3936.374197915291,20.976523833736533
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Uso antrópico,Superfície não vegetada,54.610781899322156,0.2910151094621037
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Uso antrópico,Água,1.3056131152914254,0.006957474887690784
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Superfície não vegetada,Vegetação natural,3.8420119563181516,0.020473677379018004
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Superfície não vegetada,Uso antrópico,28.48816738728952,0.15181044589090006
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Superfície não vegetada,Superfície não vegetada,46.35028241212514,0.2469957770359527
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Superfície não vegetada,Água,0.01425072633439228,7.594062087891711e-05
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Água,Vegetação natural,0.20462619961044246,0.0010904314827103094
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Água,Uso antrópico,0.38539955116610664,0.00205375364842821
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Água,Superfície não vegetada,0.032865657655357164,0.00017513763083909457
+pré-evento (t-1) → pós-evento (t+1),Hotspot,Água,Água,1.8133821267499244,0.00966332251176396
+pré-evento (t-1) → pós-evento (t+1),Controle,Vegetação natural,Vegetação natural,11394.64582591205,20.600785534620112
+pré-evento (t-1) → pós-evento (t+1),Controle,Vegetação natural,Uso antrópico,17690.866149122932,31.983946234729185
+pré-evento (t-1) → pós-evento (t+1),Controle,Vegetação natural,Superfície não vegetada,539.2086950200204,0.9748545811971921
+pré-evento (t-1) → pós-evento (t+1),Controle,Vegetação natural,Água,31.55528014550868,0.057049913502726014
+pré-evento (t-1) → pós-evento (t+1),Controle,Vegetação natural,Sem dados,0.9281641568709664,0.0016780609971341345
+pré-evento (t-1) → pós-evento (t+1),Controle,Uso antrópico,Vegetação natural,392.99568233347253,0.7105108742715609
+pré-evento (t-1) → pós-evento (t+1),Controle,Uso antrópico,Uso antrópico,24708.853759400645,44.67201568882125
+pré-evento (t-1) → pós-evento (t+1),Controle,Uso antrópico,Superfície não vegetada,185.06986588704464,0.33459439409603126
+pré-evento (t-1) → pós-evento (t+1),Controle,Uso antrópico,Água,16.263314454451187,0.029403024743107294
+pré-evento (t-1) → pós-evento (t+1),Controle,Superfície não vegetada,Vegetação natural,10.19642451805501,0.018434478607375265
+pré-evento (t-1) → pós-evento (t+1),Controle,Superfície não vegetada,Uso antrópico,116.03854517246766,0.20979021369942363
+pré-evento (t-1) → pós-evento (t+1),Controle,Superfície não vegetada,Superfície não vegetada,187.30367612379908,0.338632979087218
+pré-evento (t-1) → pós-evento (t+1),Controle,Superfície não vegetada,Água,1.6400204141889232,0.002965051247865406
+pré-evento (t-1) → pós-evento (t+1),Controle,Água,Vegetação natural,2.9160536971703035,0.005272037212971745
+pré-evento (t-1) → pós-evento (t+1),Controle,Água,Uso antrópico,5.163250843780026,0.009334824874703364
+pré-evento (t-1) → pós-evento (t+1),Controle,Água,Superfície não vegetada,0.3894930647507925,0.0007041783673439218
+pré-evento (t-1) → pós-evento (t+1),Controle,Água,Água,26.593466862206903,0.04807927475942418
+pré-evento (t-1) → pós-evento (t+1),Controle,Sem dados,Vegetação natural,0.009640558100060325,1.742950793624083e-05
+pré-evento (t-1) → pós-evento (t+1),Controle,Sem dados,Sem dados,1.0681938482150208,0.0019312256574430932

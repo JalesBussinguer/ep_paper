@@ -1,0 +1,226 @@
+intervalo,escopo,classe_origem,classe_destino,area_estimada_km2,participacao_pct
+pré-evento (t-1) → detecção (t),Todos,15 - Pastagem,15 - Pastagem,21295.304993447837,26.21442308170013
+pré-evento (t-1) → detecção (t),Todos,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,13606.509091001559,16.7495504800828
+pré-evento (t-1) → detecção (t),Todos,3 - Formação Florestal,3 - Formação Florestal,8467.050757311416,10.422900769661831
+pré-evento (t-1) → detecção (t),Todos,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,7166.75051523385,8.822237116826326
+pré-evento (t-1) → detecção (t),Todos,4 - Formação Savânica,4 - Formação Savânica,7154.422508100039,8.807061396410047
+pré-evento (t-1) → detecção (t),Todos,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,6070.368894792479,7.472596354879356
+pré-evento (t-1) → detecção (t),Todos,4 - Formação Savânica,15 - Pastagem,2618.6819848910022,3.2235855504056152
+pré-evento (t-1) → detecção (t),Todos,12 - Formação Campestre,12 - Formação Campestre,2513.5722378410887,3.094195932364235
+pré-evento (t-1) → detecção (t),Todos,3 - Formação Florestal,15 - Pastagem,2384.3164143153285,2.935082604580464
+pré-evento (t-1) → detecção (t),Todos,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,1658.5130189478887,2.0416219433619163
+pré-evento (t-1) → detecção (t),Todos,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,1452.882194809524,1.7884913390216488
+pré-evento (t-1) → detecção (t),Todos,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,1116.8444529345904,1.3748304151870747
+pré-evento (t-1) → detecção (t),Todos,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,1055.735437795715,1.2996054969504314
+pré-evento (t-1) → detecção (t),Todos,4 - Formação Savânica,25 - Outra Área não Vegetada,321.17781214932063,0.3953684182841061
+pré-evento (t-1) → detecção (t),Todos,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,316.60012131612245,0.389733301798308
+pré-evento (t-1) → detecção (t),Todos,4 - Formação Savânica,19 - Cultura Anual e Perene,310.09716581920384,0.38172819331406027
+pré-evento (t-1) → detecção (t),Todos,3 - Formação Florestal,4 - Formação Savânica,309.23453851146337,0.3806663030422893
+pré-evento (t-1) → detecção (t),Todos,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,298.30710065291606,0.36721467700025406
+pré-evento (t-1) → detecção (t),Todos,12 - Formação Campestre,15 - Pastagem,296.47654470472577,0.3649612709976001
+pré-evento (t-1) → detecção (t),Todos,9 - Floresta Plantada,9 - Floresta Plantada,282.6890348598152,0.3479889094170171
+pré-evento (t-1) → detecção (t),Todos,11 - Área Úmida Natural não Florestal,21 - Mosaico de Agricultura e Pastagem,271.27410534296865,0.3339371833724983
+pré-evento (t-1) → detecção (t),Todos,21 - Mosaico de Agricultura e Pastagem,25 - Outra Área não Vegetada,182.6192016424188,0.22480340226024573
+pré-evento (t-1) → detecção (t),Todos,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,153.94384941052803,0.18950417477067255
+pré-evento (t-1) → detecção (t),Todos,11 - Área Úmida Natural não Florestal,15 - Pastagem,145.59988983170967,0.17923279867894487
+pré-evento (t-1) → detecção (t),Todos,12 - Formação Campestre,25 - Outra Área não Vegetada,133.08461647972368,0.1638265544043016
+pré-evento (t-1) → detecção (t),Hotspot,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,11637.434916163207,25.12838593146852
+pré-evento (t-1) → detecção (t),Hotspot,15 - Pastagem,15 - Pastagem,7296.015607027007,15.754081312262008
+pré-evento (t-1) → detecção (t),Hotspot,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,4936.326288665442,10.658870529360158
+pré-evento (t-1) → detecção (t),Hotspot,3 - Formação Florestal,3 - Formação Florestal,4629.158586092501,9.995611947761988
+pré-evento (t-1) → detecção (t),Hotspot,4 - Formação Savânica,4 - Formação Savânica,4471.094405834096,9.654308408615416
+pré-evento (t-1) → detecção (t),Hotspot,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,3950.2332679520214,8.529627601917529
+pré-evento (t-1) → detecção (t),Hotspot,12 - Formação Campestre,12 - Formação Campestre,1564.3832721350705,3.3779288039106823
+pré-evento (t-1) → detecção (t),Hotspot,3 - Formação Florestal,15 - Pastagem,1510.3640601880634,3.2612866387516846
+pré-evento (t-1) → detecção (t),Hotspot,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,1416.5064204647367,3.0586224768830945
+pré-evento (t-1) → detecção (t),Hotspot,4 - Formação Savânica,15 - Pastagem,1345.6774045901545,2.9056833748503412
+pré-evento (t-1) → detecção (t),Hotspot,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,539.1770947167113,1.1642299371858817
+pré-evento (t-1) → detecção (t),Hotspot,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,433.91310222882527,0.9369363585769901
+pré-evento (t-1) → detecção (t),Hotspot,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,377.78541272597977,0.8157414171290049
+pré-evento (t-1) → detecção (t),Hotspot,4 - Formação Savânica,19 - Cultura Anual e Perene,236.8926664588099,0.5115156724824205
+pré-evento (t-1) → detecção (t),Hotspot,4 - Formação Savânica,25 - Outra Área não Vegetada,222.0608310128426,0.47948970732401097
+pré-evento (t-1) → detecção (t),Hotspot,3 - Formação Florestal,4 - Formação Savânica,185.81467800342273,0.40122440849198543
+pré-evento (t-1) → detecção (t),Hotspot,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,159.65954784513255,0.3447483715096025
+pré-evento (t-1) → detecção (t),Hotspot,11 - Área Úmida Natural não Florestal,21 - Mosaico de Agricultura e Pastagem,151.01772727501285,0.326088331389003
+pré-evento (t-1) → detecção (t),Hotspot,21 - Mosaico de Agricultura e Pastagem,25 - Outra Área não Vegetada,136.70733888887514,0.29518831220207464
+pré-evento (t-1) → detecção (t),Hotspot,12 - Formação Campestre,15 - Pastagem,126.91955957022124,0.27405383558389995
+pré-evento (t-1) → detecção (t),Hotspot,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,126.63410642824755,0.2734374646423188
+pré-evento (t-1) → detecção (t),Hotspot,12 - Formação Campestre,25 - Outra Área não Vegetada,101.07592091293226,0.21825039343946195
+pré-evento (t-1) → detecção (t),Hotspot,4 - Formação Savânica,12 - Formação Campestre,83.21986709897695,0.179694318610038
+pré-evento (t-1) → detecção (t),Hotspot,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,70.1709464087155,0.15151815114218842
+pré-evento (t-1) → detecção (t),Hotspot,3 - Formação Florestal,25 - Outra Área não Vegetada,50.482923038240024,0.10900635597038882
+pré-evento (t-1) → detecção (t),Controle,15 - Pastagem,15 - Pastagem,13999.289386420829,40.085972777809275
+pré-evento (t-1) → detecção (t),Controle,3 - Formação Florestal,3 - Formação Florestal,3837.892171218915,10.989532172174217
+pré-evento (t-1) → detecção (t),Controle,4 - Formação Savânica,4 - Formação Savânica,2683.328102265943,7.683519805348053
+pré-evento (t-1) → detecção (t),Controle,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,2230.424226568408,6.386661662692185
+pré-evento (t-1) → detecção (t),Controle,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,2120.135626840458,6.070858075498276
+pré-evento (t-1) → detecção (t),Controle,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,1969.0741748383518,5.63830431611914
+pré-evento (t-1) → detecção (t),Controle,4 - Formação Savânica,15 - Pastagem,1273.0045803008477,3.6451583750718473
+pré-evento (t-1) → detecção (t),Controle,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,1018.9690925806988,2.9177457640271
+pré-evento (t-1) → detecção (t),Controle,12 - Formação Campestre,12 - Formação Campestre,949.1889657060183,2.7179353172880116
+pré-evento (t-1) → detecção (t),Controle,3 - Formação Florestal,15 - Pastagem,873.952354127265,2.5025006133975456
+pré-evento (t-1) → detecção (t),Controle,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,739.0590402086108,2.116243171295041
+pré-evento (t-1) → detecção (t),Controle,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,516.5583430790036,1.4791281976712716
+pré-evento (t-1) → detecção (t),Controle,9 - Floresta Plantada,9 - Floresta Plantada,272.7285744734511,0.7809389398491893
+pré-evento (t-1) → detecção (t),Controle,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,242.00659848315195,0.6929687394172871
+pré-evento (t-1) → detecção (t),Controle,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,171.6729942246685,0.49157344942452796
+pré-evento (t-1) → detecção (t),Controle,12 - Formação Campestre,15 - Pastagem,169.55698513450454,0.4855144073942813
+pré-evento (t-1) → detecção (t),Controle,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,156.94057347098993,0.44938820694671816
+pré-evento (t-1) → detecção (t),Controle,3 - Formação Florestal,4 - Formação Savânica,123.41986050804066,0.3534040215902151
+pré-evento (t-1) → detecção (t),Controle,11 - Área Úmida Natural não Florestal,21 - Mosaico de Agricultura e Pastagem,120.2563780679558,0.3443456138756546
+pré-evento (t-1) → detecção (t),Controle,11 - Área Úmida Natural não Florestal,15 - Pastagem,106.75311503468798,0.30567997739783315
+pré-evento (t-1) → detecção (t),Controle,4 - Formação Savânica,25 - Outra Área não Vegetada,99.11698113647802,0.28381444928979455
+pré-evento (t-1) → detecção (t),Controle,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,83.77290300181254,0.23987776926063514
+pré-evento (t-1) → detecção (t),Controle,15 - Pastagem,19 - Cultura Anual e Perene,79.03582529001677,0.22631348303439258
+pré-evento (t-1) → detecção (t),Controle,4 - Formação Savânica,19 - Cultura Anual e Perene,73.2044993603939,0.20961589460535876
+pré-evento (t-1) → detecção (t),Controle,24 - Infraestrutura Urbana,24 - Infraestrutura Urbana,70.54242935064542,0.20199324584099296
+detecção (t) → pós-evento (t+1),Todos,15 - Pastagem,15 - Pastagem,26453.68091149123,35.71090299955681
+detecção (t) → pós-evento (t+1),Todos,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,20229.73137007979,27.308939617178098
+detecção (t) → pós-evento (t+1),Todos,3 - Formação Florestal,3 - Formação Florestal,6457.037452172334,8.716618261576862
+detecção (t) → pós-evento (t+1),Todos,4 - Formação Savânica,4 - Formação Savânica,5625.4595436580885,7.59403731993457
+detecção (t) → pós-evento (t+1),Todos,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,2797.8562871855734,3.776940336306185
+detecção (t) → pós-evento (t+1),Todos,12 - Formação Campestre,12 - Formação Campestre,2086.33715719415,2.8164316374046514
+detecção (t) → pós-evento (t+1),Todos,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,2014.2866565646113,2.7191677274157287
+detecção (t) → pós-evento (t+1),Todos,3 - Formação Florestal,15 - Pastagem,1006.4395565937267,1.3586338135961702
+detecção (t) → pós-evento (t+1),Todos,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,955.7860831410028,1.2902546234519703
+detecção (t) → pós-evento (t+1),Todos,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,727.9240911220907,0.9826544251469225
+detecção (t) → pós-evento (t+1),Todos,4 - Formação Savânica,15 - Pastagem,656.9818222617332,0.8868865624318244
+detecção (t) → pós-evento (t+1),Todos,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,623.7043770933193,0.8419639816969036
+detecção (t) → pós-evento (t+1),Todos,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,611.3715488518195,0.8253153937549859
+detecção (t) → pós-evento (t+1),Todos,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,484.91477152302735,0.6546062314295495
+detecção (t) → pós-evento (t+1),Todos,21 - Mosaico de Agricultura e Pastagem,25 - Outra Área não Vegetada,434.9647578634763,0.5871766703567115
+detecção (t) → pós-evento (t+1),Todos,9 - Floresta Plantada,9 - Floresta Plantada,321.12562439594205,0.43350058019691873
+detecção (t) → pós-evento (t+1),Todos,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,269.0243500200205,0.36316694452568743
+detecção (t) → pós-evento (t+1),Todos,12 - Formação Campestre,15 - Pastagem,174.99129172300349,0.2362278831968816
+detecção (t) → pós-evento (t+1),Todos,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,174.64222583614296,0.2357566649166038
+detecção (t) → pós-evento (t+1),Todos,3 - Formação Florestal,4 - Formação Savânica,158.5362489263613,0.21401454966758865
+detecção (t) → pós-evento (t+1),Todos,24 - Infraestrutura Urbana,24 - Infraestrutura Urbana,124.78671418943696,0.16845467596596933
+detecção (t) → pós-evento (t+1),Todos,4 - Formação Savânica,19 - Cultura Anual e Perene,107.35782620793599,0.1449267090951223
+detecção (t) → pós-evento (t+1),Todos,15 - Pastagem,19 - Cultura Anual e Perene,102.48304635835551,0.1383460449170441
+detecção (t) → pós-evento (t+1),Todos,19 - Cultura Anual e Perene,15 - Pastagem,91.63559827862622,0.1237026322492943
+detecção (t) → pós-evento (t+1),Todos,15 - Pastagem,4 - Formação Savânica,89.97551777583674,0.12146162185815366
+detecção (t) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,15926.163826135551,38.87479996854356
+detecção (t) → pós-evento (t+1),Hotspot,15 - Pastagem,15 - Pastagem,10153.213863838184,24.783379243331996
+detecção (t) → pós-evento (t+1),Hotspot,4 - Formação Savânica,4 - Formação Savânica,3413.817329194496,8.332921050567004
+detecção (t) → pós-evento (t+1),Hotspot,3 - Formação Florestal,3 - Formação Florestal,3317.553682433494,8.097947327269287
+detecção (t) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,1618.2808701695944,3.9501254544126247
+detecção (t) → pós-evento (t+1),Hotspot,12 - Formação Campestre,12 - Formação Campestre,1246.281506159702,3.0420975688411995
+detecção (t) → pós-evento (t+1),Hotspot,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,791.0097032194001,1.9308067103622588
+detecção (t) → pós-evento (t+1),Hotspot,3 - Formação Florestal,15 - Pastagem,600.2507422775727,1.465175656344641
+detecção (t) → pós-evento (t+1),Hotspot,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,479.8120729543044,1.1711921692015415
+detecção (t) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,470.23306535389173,1.1478103926212888
+detecção (t) → pós-evento (t+1),Hotspot,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,435.3904556481414,1.0627616955539962
+detecção (t) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,25 - Outra Área não Vegetada,367.7081927685353,0.8975533968332923
+detecção (t) → pós-evento (t+1),Hotspot,4 - Formação Savânica,15 - Pastagem,319.9889228528143,0.7810735531703553
+detecção (t) → pós-evento (t+1),Hotspot,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,315.94356133386395,0.7711990710561148
+detecção (t) → pós-evento (t+1),Hotspot,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,294.2446368573408,0.7182333124612496
+detecção (t) → pós-evento (t+1),Hotspot,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,140.98541210710104,0.3441368401065941
+detecção (t) → pós-evento (t+1),Hotspot,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,107.43518300268352,0.2622427657035233
+detecção (t) → pós-evento (t+1),Hotspot,12 - Formação Campestre,15 - Pastagem,100.86961187951445,0.24621660479755605
+detecção (t) → pós-evento (t+1),Hotspot,3 - Formação Florestal,4 - Formação Savânica,89.30910940761387,0.21799811941481229
+detecção (t) → pós-evento (t+1),Hotspot,4 - Formação Savânica,19 - Cultura Anual e Perene,87.21638450489759,0.21288990485225837
+detecção (t) → pós-evento (t+1),Hotspot,4 - Formação Savânica,25 - Outra Área não Vegetada,63.208529386070516,0.15428818659750895
+detecção (t) → pós-evento (t+1),Hotspot,19 - Cultura Anual e Perene,15 - Pastagem,42.49532582192858,0.10372851296522242
+detecção (t) → pós-evento (t+1),Hotspot,15 - Pastagem,19 - Cultura Anual e Perene,40.40125435540296,0.09861701152207977
+detecção (t) → pós-evento (t+1),Hotspot,15 - Pastagem,4 - Formação Savânica,38.52465495732327,0.09403634620820682
+detecção (t) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,4 - Formação Savânica,35.79568323411229,0.08737509174556321
+detecção (t) → pós-evento (t+1),Controle,15 - Pastagem,15 - Pastagem,16300.467047653045,49.23201172091311
+detecção (t) → pós-evento (t+1),Controle,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,4303.567543944237,12.99798877822397
+detecção (t) → pós-evento (t+1),Controle,3 - Formação Florestal,3 - Formação Florestal,3139.4837697388407,9.482127186757706
+detecção (t) → pós-evento (t+1),Controle,4 - Formação Savânica,4 - Formação Savânica,2211.6422144635926,6.679783782061322
+detecção (t) → pós-evento (t+1),Controle,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,1223.2769533452113,3.6946417013054527
+detecção (t) → pós-evento (t+1),Controle,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,1179.5754170159792,3.5626507256792395
+detecção (t) → pós-evento (t+1),Controle,12 - Formação Campestre,12 - Formação Campestre,840.0556510344484,2.537205194000988
+detecção (t) → pós-evento (t+1),Controle,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,639.8425218071387,1.9325050282950729
+detecção (t) → pós-evento (t+1),Controle,3 - Formação Florestal,15 - Pastagem,406.18881431615404,1.2268048767471327
+detecção (t) → pós-evento (t+1),Controle,4 - Formação Savânica,15 - Pastagem,336.99289940891884,1.0178136813541883
+detecção (t) → pós-evento (t+1),Controle,9 - Floresta Plantada,9 - Floresta Plantada,308.2573724562796,0.9310242785963919
+detecção (t) → pós-evento (t+1),Controle,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,292.5336354739493,0.8835341544700346
+detecção (t) → pós-evento (t+1),Controle,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,190.6701346656865,0.5758776283677538
+detecção (t) → pós-evento (t+1),Controle,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,161.589167017337,0.48804489719915967
+detecção (t) → pós-evento (t+1),Controle,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,143.89230413901487,0.43459537590005126
+detecção (t) → pós-evento (t+1),Controle,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,141.13848349792778,0.4262780602254177
+detecção (t) → pós-evento (t+1),Controle,24 - Infraestrutura Urbana,24 - Infraestrutura Urbana,90.41272362538201,0.2730719467259297
+detecção (t) → pós-evento (t+1),Controle,12 - Formação Campestre,15 - Pastagem,74.12167984348905,0.22386839592757746
+detecção (t) → pós-evento (t+1),Controle,3 - Formação Florestal,4 - Formação Savânica,69.22713951874745,0.20908550253368205
+detecção (t) → pós-evento (t+1),Controle,21 - Mosaico de Agricultura e Pastagem,25 - Outra Área não Vegetada,67.25656509494097,0.20313381152715101
+detecção (t) → pós-evento (t+1),Controle,15 - Pastagem,19 - Cultura Anual e Perene,62.08179200295255,0.18750453607307613
+detecção (t) → pós-evento (t+1),Controle,19 - Cultura Anual e Perene,21 - Mosaico de Agricultura e Pastagem,54.82123312073792,0.16557559876443403
+detecção (t) → pós-evento (t+1),Controle,15 - Pastagem,4 - Formação Savânica,51.45086281851346,0.15539612907575276
+detecção (t) → pós-evento (t+1),Controle,19 - Cultura Anual e Perene,15 - Pastagem,49.14027245669764,0.14841749395796183
+detecção (t) → pós-evento (t+1),Controle,36 - Lavoura Perene,36 - Lavoura Perene,44.75066628771486,0.13515964424544893
+pré-evento (t-1) → pós-evento (t+1),Todos,15 - Pastagem,15 - Pastagem,20085.498772394312,27.114234149815985
+pré-evento (t-1) → pós-evento (t+1),Todos,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,10549.52211575364,14.241230255548608
+pré-evento (t-1) → pós-evento (t+1),Todos,3 - Formação Florestal,3 - Formação Florestal,6317.747651669071,8.528585277764808
+pré-evento (t-1) → pós-evento (t+1),Todos,4 - Formação Savânica,4 - Formação Savânica,5225.526092242825,7.054150839200446
+pré-evento (t-1) → pós-evento (t+1),Todos,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,4931.080454223442,6.656666660982162
+pré-evento (t-1) → pós-evento (t+1),Todos,3 - Formação Florestal,15 - Pastagem,4684.658037247567,6.324010987883785
+pré-evento (t-1) → pós-evento (t+1),Todos,4 - Formação Savânica,15 - Pastagem,4076.4524090319687,5.502969399544486
+pré-evento (t-1) → pós-evento (t+1),Todos,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,3937.580645311141,5.315500740638208
+pré-evento (t-1) → pós-evento (t+1),Todos,12 - Formação Campestre,12 - Formação Campestre,1931.5917330633347,2.607534476769424
+pré-evento (t-1) → pós-evento (t+1),Todos,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,1577.4723024680193,2.1294942116525064
+pré-evento (t-1) → pós-evento (t+1),Todos,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,1556.354786996616,2.1009868160611678
+pré-evento (t-1) → pós-evento (t+1),Todos,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,1349.5082899426523,1.8217562917040262
+pré-evento (t-1) → pós-evento (t+1),Todos,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,909.5068611359172,1.2277804137777826
+pré-evento (t-1) → pós-evento (t+1),Todos,4 - Formação Savânica,19 - Cultura Anual e Perene,714.5351684675918,0.9645801722751538
+pré-evento (t-1) → pós-evento (t+1),Todos,4 - Formação Savânica,25 - Outra Área não Vegetada,551.2509696358657,0.7441561713450155
+pré-evento (t-1) → pós-evento (t+1),Todos,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,533.9188782976956,0.720758874211671
+pré-evento (t-1) → pós-evento (t+1),Todos,12 - Formação Campestre,15 - Pastagem,499.92279324218697,0.6748661721773545
+pré-evento (t-1) → pós-evento (t+1),Todos,3 - Formação Florestal,4 - Formação Savânica,433.2073718494185,0.5848043032864815
+pré-evento (t-1) → pós-evento (t+1),Todos,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,314.820749806664,0.4249893727912123
+pré-evento (t-1) → pós-evento (t+1),Todos,9 - Floresta Plantada,9 - Floresta Plantada,263.6736851301872,0.3559438637187753
+pré-evento (t-1) → pós-evento (t+1),Todos,11 - Área Úmida Natural não Florestal,21 - Mosaico de Agricultura e Pastagem,257.2447119329046,0.34726513053971203
+pré-evento (t-1) → pós-evento (t+1),Todos,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,233.65395853592423,0.3154190101807083
+pré-evento (t-1) → pós-evento (t+1),Todos,11 - Área Úmida Natural não Florestal,15 - Pastagem,229.20603709627758,0.3094145795832305
+pré-evento (t-1) → pós-evento (t+1),Todos,3 - Formação Florestal,19 - Cultura Anual e Perene,194.01466527189197,0.2619083111797258
+pré-evento (t-1) → pós-evento (t+1),Todos,15 - Pastagem,19 - Cultura Anual e Perene,186.18828078925836,0.25134315550132796
+pré-evento (t-1) → pós-evento (t+1),Hotspot,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,9283.725807448987,22.661011632639806
+pré-evento (t-1) → pós-evento (t+1),Hotspot,15 - Pastagem,15 - Pastagem,6683.188998975821,16.3132590072193
+pré-evento (t-1) → pós-evento (t+1),Hotspot,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,3463.4636360713966,8.454104674576273
+pré-evento (t-1) → pós-evento (t+1),Hotspot,3 - Formação Florestal,3 - Formação Florestal,3267.8397215301425,7.976598563884707
+pré-evento (t-1) → pós-evento (t+1),Hotspot,4 - Formação Savânica,4 - Formação Savânica,3199.663019542329,7.810183369288887
+pré-evento (t-1) → pós-evento (t+1),Hotspot,3 - Formação Florestal,15 - Pastagem,2909.9693114809934,7.103058598002221
+pré-evento (t-1) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,2501.6486238197344,6.106372564307109
+pré-evento (t-1) → pós-evento (t+1),Hotspot,4 - Formação Savânica,15 - Pastagem,2103.353167737183,5.134157512859526
+pré-evento (t-1) → pós-evento (t+1),Hotspot,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,1356.82641971489,3.3119309982164284
+pré-evento (t-1) → pós-evento (t+1),Hotspot,12 - Formação Campestre,12 - Formação Campestre,1154.653841212023,2.8184399959748236
+pré-evento (t-1) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,787.5051918883904,1.9222524107539047
+pré-evento (t-1) → pós-evento (t+1),Hotspot,4 - Formação Savânica,19 - Cultura Anual e Perene,596.008079334953,1.4548195734216691
+pré-evento (t-1) → pós-evento (t+1),Hotspot,4 - Formação Savânica,25 - Outra Área não Vegetada,436.1746994068124,1.0646759870040743
+pré-evento (t-1) → pós-evento (t+1),Hotspot,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,392.73002252193294,0.95863016567288
+pré-evento (t-1) → pós-evento (t+1),Hotspot,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,299.268208284511,0.7304955456324576
+pré-evento (t-1) → pós-evento (t+1),Hotspot,3 - Formação Florestal,4 - Formação Savânica,250.36377127924814,0.6111227809850187
+pré-evento (t-1) → pós-evento (t+1),Hotspot,12 - Formação Campestre,15 - Pastagem,246.59765808042533,0.6019299270836374
+pré-evento (t-1) → pós-evento (t+1),Hotspot,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,208.48574332413702,0.5089010546732248
+pré-evento (t-1) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,182.38147192929569,0.44518211143758507
+pré-evento (t-1) → pós-evento (t+1),Hotspot,11 - Área Úmida Natural não Florestal,21 - Mosaico de Agricultura e Pastagem,142.3464673004202,0.347459093284701
+pré-evento (t-1) → pós-evento (t+1),Hotspot,12 - Formação Campestre,25 - Outra Área não Vegetada,127.19470193730398,0.31047455299667265
+pré-evento (t-1) → pós-evento (t+1),Hotspot,21 - Mosaico de Agricultura e Pastagem,25 - Outra Área não Vegetada,120.65020156358689,0.2944998245121645
+pré-evento (t-1) → pós-evento (t+1),Hotspot,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,119.09975241430963,0.290715272174417
+pré-evento (t-1) → pós-evento (t+1),Hotspot,3 - Formação Florestal,19 - Cultura Anual e Perene,102.2293655871172,0.24953568112796506
+pré-evento (t-1) → pós-evento (t+1),Hotspot,4 - Formação Savânica,12 - Formação Campestre,87.32532732992856,0.21315582768071353
+pré-evento (t-1) → pós-evento (t+1),Controle,15 - Pastagem,15 - Pastagem,13402.30977341849,40.47875867135042
+pré-evento (t-1) → pós-evento (t+1),Controle,3 - Formação Florestal,3 - Formação Florestal,3049.9079301389284,9.211582866021297
+pré-evento (t-1) → pós-evento (t+1),Controle,4 - Formação Savânica,4 - Formação Savânica,2025.8630727004959,6.1186783328712115
+pré-evento (t-1) → pós-evento (t+1),Controle,4 - Formação Savânica,15 - Pastagem,1973.099241294786,5.959316668042092
+pré-evento (t-1) → pós-evento (t+1),Controle,3 - Formação Florestal,15 - Pastagem,1774.688725766574,5.36006090454274
+pré-evento (t-1) → pós-evento (t+1),Controle,3 - Formação Florestal,21 - Mosaico de Agricultura e Pastagem,1467.616818152045,4.4326170643971725
+pré-evento (t-1) → pós-evento (t+1),Controle,21 - Mosaico de Agricultura e Pastagem,21 - Mosaico de Agricultura e Pastagem,1435.9320214914064,4.33692003461201
+pré-evento (t-1) → pós-evento (t+1),Controle,4 - Formação Savânica,21 - Mosaico de Agricultura e Pastagem,1265.7963083046525,3.8230621554930075
+pré-evento (t-1) → pós-evento (t+1),Controle,19 - Cultura Anual e Perene,19 - Cultura Anual e Perene,956.7782674207194,2.8897404435263643
+pré-evento (t-1) → pós-evento (t+1),Controle,12 - Formação Campestre,12 - Formação Campestre,776.9378918513117,2.346571744614679
+pré-evento (t-1) → pós-evento (t+1),Controle,21 - Mosaico de Agricultura e Pastagem,15 - Pastagem,768.8495951082256,2.32214280531535
+pré-evento (t-1) → pós-evento (t+1),Controle,11 - Área Úmida Natural não Florestal,11 - Área Úmida Natural não Florestal,610.2386528514062,1.8430929875754887
+pré-evento (t-1) → pós-evento (t+1),Controle,15 - Pastagem,21 - Mosaico de Agricultura e Pastagem,325.43313497355865,0.9828999297108213
+pré-evento (t-1) → pós-evento (t+1),Controle,9 - Floresta Plantada,9 - Floresta Plantada,254.25828570491242,0.767931793939967
+pré-evento (t-1) → pós-evento (t+1),Controle,12 - Formação Campestre,15 - Pastagem,253.3251351617616,0.7651134158932845
+pré-evento (t-1) → pós-evento (t+1),Controle,12 - Formação Campestre,21 - Mosaico de Agricultura e Pastagem,220.6458827531293,0.6664128490378024
+pré-evento (t-1) → pós-evento (t+1),Controle,3 - Formação Florestal,4 - Formação Savânica,182.84360057017037,0.5522392861535009
+pré-evento (t-1) → pós-evento (t+1),Controle,11 - Área Úmida Natural não Florestal,15 - Pastagem,159.40585419471435,0.4814506761771765
+pré-evento (t-1) → pós-evento (t+1),Controle,21 - Mosaico de Agricultura e Pastagem,19 - Cultura Anual e Perene,132.43927787736834,0.4000040036709658
+pré-evento (t-1) → pós-evento (t+1),Controle,15 - Pastagem,19 - Cultura Anual e Perene,123.09517646286119,0.3717821797799349
+pré-evento (t-1) → pós-evento (t+1),Controle,4 - Formação Savânica,19 - Cultura Anual e Perene,118.52708913263876,0.35798526657946034
+pré-evento (t-1) → pós-evento (t+1),Controle,4 - Formação Savânica,25 - Outra Área não Vegetada,115.07627022905328,0.347562819405928
+pré-evento (t-1) → pós-evento (t+1),Controle,11 - Área Úmida Natural não Florestal,21 - Mosaico de Agricultura e Pastagem,114.89824463248438,0.3470251318518671
+pré-evento (t-1) → pós-evento (t+1),Controle,25 - Outra Área não Vegetada,25 - Outra Área não Vegetada,114.55420612161458,0.3459860384350913
+pré-evento (t-1) → pós-evento (t+1),Controle,3 - Formação Florestal,19 - Cultura Anual e Perene,91.78529968477478,0.2772175138711115

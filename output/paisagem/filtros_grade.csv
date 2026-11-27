@@ -1,0 +1,3 @@
+area_km2,lado_km,n_hexagonos_tocam_bioma,n_hexagonos_filtro_bioma,n_municipios_total,n_municipios_com_celula_principal,n_municipios_sem_celula,area_elipsoidal_min_km2,area_elipsoidal_max_km2
+100.0,6.204032394013997,21556,18721,1435,1148,287,100.00001187447548,100.0000119133377
+625.0,15.510080985034993,3695,2838,1435,790,645,625.0004638490258,625.0004654719696

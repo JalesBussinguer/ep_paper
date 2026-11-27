@@ -1,0 +1,17 @@
+periodo,definicao,descricao,n_municipios,pct_area_desmatada,jaccard_vs_atual
+2020-2025,uniao_sem_fdr,"União Ai ∪ Pi, qualquer nível, sem FDR (atual)",348,66.91280043590474,1.0
+2020-2025,uniao_95_99,"União Ai ∪ Pi, só 95% e 99%",295,60.783488945715426,0.8477011494252874
+2020-2025,uniao_fdr_q10,"União Ai ∪ Pi, FDR pseudo-p q ≤ 0,10",147,35.56877582071203,0.4224137931034483
+2020-2025,uniao_fdr_q05,"União Ai ∪ Pi, FDR pseudo-p q ≤ 0,05",69,19.77452164832267,0.19827586206896552
+2020-2025,uniao_fdr_q01,"União Ai ∪ Pi, FDR pseudo-p q ≤ 0,01",0,0.0,0.0
+2020-2025,uniao_fdr_z_q05,"União Ai ∪ Pi, FDR sobre p do Z (original) q ≤ 0,05",229,55.109834056763944,0.6580459770114943
+2020-2025,nucleo_robusto,"Núcleo robusto (hot nas 8 combinações, sem FDR)",101,36.40024869375712,0.29022988505747127
+2020-2025,nucleo_robusto_fdr,"Núcleo robusto (hot nas 8 combinações, com FDR)",21,10.403162695537766,0.0603448275862069
+2021-2025,uniao_sem_fdr,"União Ai ∪ Pi, qualquer nível, sem FDR (atual)",279,72.8401056968363,0.6675531914893617
+2021-2025,uniao_95_99,"União Ai ∪ Pi, só 95% e 99%",239,69.9736160688579,0.6126373626373627
+2021-2025,uniao_fdr_q10,"União Ai ∪ Pi, FDR pseudo-p q ≤ 0,10",147,53.453706917599035,0.4142857142857143
+2021-2025,uniao_fdr_q05,"União Ai ∪ Pi, FDR pseudo-p q ≤ 0,05",84,35.178517476689045,0.2342857142857143
+2021-2025,uniao_fdr_q01,"União Ai ∪ Pi, FDR pseudo-p q ≤ 0,01",0,0.0,0.0
+2021-2025,uniao_fdr_z_q05,"União Ai ∪ Pi, FDR sobre p do Z (original) q ≤ 0,05",196,66.59638086256386,0.532394366197183
+2021-2025,nucleo_robusto,"Núcleo robusto (hot nas 8 combinações, sem FDR)",108,51.76241043002405,0.3028571428571429
+2021-2025,nucleo_robusto_fdr,"Núcleo robusto (hot nas 8 combinações, com FDR)",24,16.727240863364482,0.06896551724137931
