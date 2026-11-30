@@ -96,14 +96,29 @@ Conversão no ano da detecção, hotspot / controle (%):
 
 ## Bloco 5 — Destinos com a Coleção 11
 
-**Sem resultados**: os rasters da Coleção 11 não estavam na máquina. O código
-(`src/collection11_destinations.py`) foi validado com rasters sintéticos de
-grades desalinhadas e as tabelas, com dados fictícios. Códigos da legenda lidos
-do PDF oficial (soja 39, outras temporárias 41, mosaico 21, pastagem 15,
-perenes 36/46/47/35/48). O padrão de nome do raster em `config` é suposição.
+**Sem resultados C4 × C11**: os GeoTIFFs ainda não foram exportados/baixados.
+O asset confirmado pelo toolkit oficial é
+`projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_coverage_v3`
+(Coleção 11.0, v3; publicação em 12/08/2026). O toolkit exporta um GeoTIFF por
+ano e usa a convenção `mapbiomas_brazil-collection_11_0-coverage-cerrado-{year}.tif`.
+O CRS e a resolução efetiva permanecem pendentes da inspeção dos seis arquivos.
+O código (`src/collection11_destinations.py`) foi validado com rasters sintéticos
+de grades desalinhadas e tabelas com dados fictícios. Códigos da legenda lidos do
+PDF oficial (soja 39, outras temporárias 41, mosaico 21, pastagem 15, perenes
+36/46/47/35/48).
+
+## Orçamento PSA — fonte e status
+
+A página oficial de estatísticas lista a tabela C11 por bioma, estado e
+município. A planilha indicada é `MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY.xlsx`,
+v1, aba `COVERAGE_11`, com as colunas requeridas `biome`, `geocode`, `class` e
+`y2025`. O orçamento não foi recalculado: `src/pes_budget_hotspots.py` e a regra
+de elegibilidade/taxas do PSA não estão disponíveis no repositório, portanto
+nenhum valor ou critério foi presumido.
 
 ## Pendências
 
-- Bloco 5 (rasters C11), blocos 6 (validação visual) e 7 (itens pequenos) e os textos do artigo.
+- Bloco 5 (exportar/baixar os rasters C11 e executar cruzamento), bloco 6 (validação visual) e os textos do artigo.
+- Orçamento PSA: obter a regra/taxas e o script de cálculo antes de estimar valores.
 - Conferir a definição oficial da Albers e as regras recriadas dos módulos do bloco 2.
 - Decidir a definição principal de hotspot e o número de permutações para a FDR.

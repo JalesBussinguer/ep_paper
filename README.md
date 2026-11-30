@@ -191,6 +191,12 @@ as saídas do manuscrito não são sobrescritas. Interpretador: ambiente conda
 | 4 | `python -m src.landscape_metrics viability`, `... run 100`, `... run 625`, `python -m src.landscape_analysis` | PLAND, LPI e ED em 2019 e 2025; padronização direta pela perda de vegetação |
 | 5 | `python -m src.collection11_destinations extract` e `... tables` | destinos com a Coleção 11 (exige os rasters em `config.MAPBIOMAS_C11_DIR`) |
 
+### Exportação dos rasters C11
+
+No [toolkit oficial MapBiomas no GEE](https://code.earthengine.google.com/?accept_repo=users%2Fmapbiomas%2Fuser-toolkit&scriptPath=users%2Fmapbiomas%2Fuser-toolkit%3Amapbiomas-user-toolkit-lulc.js), selecione Brazil, Collection 11.0, Coverage, território Cerrado e anos 2020–2025; mantenha buffer zero e exporte as imagens para o Google Drive. Baixe os seis GeoTIFFs para `config.MAPBIOMAS_C11_DIR`.
+
+O asset confirmado pelo [catálogo oficial do toolkit](https://github.com/mapbiomas/user-toolkit/blob/master/data/collections-lulc.js) é `projects/mapbiomas-public/assets/brazil/lulc/collection11/mapbiomas_brazil_collection11_coverage_v3`. Com o território nomeado Cerrado, os arquivos seguem `mapbiomas_brazil-collection_11_0-coverage-cerrado-{year}.tif`. Após baixar, rode `python -m src.review_deliverables block5-status` para registrar CRS, transformação, resolução real e anos ausentes; informe a data real de download manualmente em `versoes.json`.
+
 Ordem: 1 → 2; `hex_grid` → `hex_gi` e métricas; 5 independe dos demais até as
 tabelas. Testes: `python -m pytest tests`. Panorama dos resultados e mapa das
 pastas versionadas: [docs/resultados_revisao.md](docs/resultados_revisao.md).
@@ -205,8 +211,8 @@ python -m src.article_figures
 
 O bloco 7 usa as trajetórias de `bloco2/nucleo_2021_2025/`; as figuras do artigo
 leem os resultados dos blocos 1–4 e gravam em `output/revisao_parecer/figuras_artigo/`.
-`block5-status` registra metadados pendentes sem tratar o padrão de nome atual
-dos rasters como confirmado.
+`block5-status` confirma o asset público, lista os arquivos esperados e registra
+os metadados dos GeoTIFFs quando estiverem no diretório configurado.
 
 ## Saídas (pasta `output/`)
 

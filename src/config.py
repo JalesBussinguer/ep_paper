@@ -140,7 +140,9 @@ LANDSCAPE_SEED = 20261126
 # Coleção 11 (30 m) do MapBiomas; os rasters ficam fora do repositório.
 MAPBIOMAS_C11_DIR = Path(r"H:\mapbiomas_c11")
 MAPBIOMAS_C11_YEARS = tuple(range(2020, 2026))
-MAPBIOMAS_C11_RASTER_PATTERN = "mapbiomas_collection110_integration_v1-classification_{year}.tif"
+MAPBIOMAS_C11_RASTER_PATTERN = (
+    "mapbiomas_brazil-collection_11_0-coverage-cerrado-{year}.tif"
+)
 
 # Níveis de confiança (bilateral) usados para classificar os municípios em
 # hot spots / cold spots, seguindo a mesma lógica do "Gi_Bin" do ArcGIS (ver

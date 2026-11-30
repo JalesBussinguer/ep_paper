@@ -1,3 +1,5 @@
+import json
+
 import numpy as np
 import pandas as pd
 import pytest
@@ -133,6 +135,13 @@ def test_c11_years_include_2020_and_cover_through_2025():
     assert config.MAPBIOMAS_C11_YEARS == tuple(range(2020, 2026))
 
 
+def test_c11_paths_follow_official_toolkit_export_names():
+    paths = c11d.c11_paths()
+    assert list(paths) == list(range(2020, 2026))
+    assert paths[2020].name == "mapbiomas_brazil-collection_11_0-coverage-cerrado-2020.tif"
+    assert paths[2025].name == "mapbiomas_brazil-collection_11_0-coverage-cerrado-2025.tif"
+
+
 def test_sequence_codes_and_typology_follow_pixel_rules():
     assert review_deliverables.sequence_label(0, 1, 0) == "N-A-N"
     result = pixel_analysis.typology(
@@ -145,6 +154,26 @@ def _write_raster(path, array, transform):
     with rasterio.open(path, "w", driver="GTiff", height=array.shape[0], width=array.shape[1], count=1,
                        dtype="uint8", crs="EPSG:4326", transform=transform) as dst:
         dst.write(array, 1)
+
+
+def test_block5_status_records_exported_raster_metadata(tmp_path, monkeypatch):
+    c11_dir = tmp_path / "c11"
+    c11_dir.mkdir()
+    monkeypatch.setattr(config, "MAPBIOMAS_C11_DIR", c11_dir)
+    monkeypatch.setattr(config, "REVIEW_DIR", tmp_path / "review")
+    transform = Affine(0.00025, 0, -50.0, 0, -0.00025, -10.0)
+    for year in config.MAPBIOMAS_C11_YEARS:
+        path = c11_dir / config.MAPBIOMAS_C11_RASTER_PATTERN.format(year=year)
+        _write_raster(path, np.ones((2, 2), dtype=np.uint8), transform)
+
+    review_deliverables.write_block5_status()
+
+    status_path = config.REVIEW_DIR / "bloco5" / "versoes.json"
+    status = json.loads(status_path.read_text(encoding="utf-8"))["mapbiomas_c11"]
+    assert status["anos_ausentes"] == []
+    assert status["crs"] == "EPSG:4326"
+    assert status["rasters"][0]["unidade_resolucao"] == "graus"
+    assert status["rasters"][0]["transform"][:6] == list(transform)[:6]
 
 
 def test_c11_sampled_at_c4_pixel_centers_with_misaligned_grids(tmp_path):

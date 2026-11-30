@@ -10,6 +10,18 @@ from . import config, pixel_analysis, provenance
 SEQUENCE_SOURCE = (
     config.REVIEW_DIR / "bloco2" / "nucleo_2021_2025" / "_trajetorias_pixel.parquet"
 )
+C11_ASSET_ID = (
+    "projects/mapbiomas-public/assets/brazil/lulc/collection11/"
+    "mapbiomas_brazil_collection11_coverage_v3"
+)
+C11_TOOLKIT_URL = (
+    "https://code.earthengine.google.com/?accept_repo=users%2Fmapbiomas%2Fuser-toolkit"
+    "&scriptPath=users%2Fmapbiomas%2Fuser-toolkit%3Amapbiomas-user-toolkit-lulc.js"
+)
+C11_STATISTICS_URL = "https://brasil.mapbiomas.org/downloads/estatisticas/"
+C11_STATISTICS_DRIVE_URL = (
+    "https://drive.google.com/uc?id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk&export=download"
+)
 
 
 def sequence_label(pre, detection, post):
@@ -136,8 +148,8 @@ def data_sources_table():
         },
         {
             "dado": "MapBiomas Coleção 11 (30 m), rasters",
-            "versao_colecao": "Coleção 11; versão específica desconhecida",
-            "data_download": "não baixado",
+            "versao_colecao": "Coleção 11.0; asset público v3",
+            "data_download": "pendente; exportação GEE ainda não executada",
             "url_origem": "https://brasil.mapbiomas.org/downloads/baixe-mapas-recortados-geotiff-via-google-earth-engine/",
             "resolucao": c11_resolution
             if c11_existing
@@ -148,12 +160,12 @@ def data_sources_table():
         },
         {
             "dado": "MapBiomas Coleção 11, tabela de estatísticas de pes_budget_hotspots.py",
-            "versao_colecao": "desconhecido",
-            "data_download": "desconhecido",
-            "url_origem": "desconhecido",
-            "resolucao": "desconhecido",
-            "crs": "desconhecido",
-            "arquivo_local": "desconhecido (script/tabela não estão no repositório)",
+            "versao_colecao": "Coleção 11; planilha v1, publicada em 2026-08-12 (aba COVERAGE_11)",
+            "data_download": "pendente; arquivo não está no repositório",
+            "url_origem": C11_STATISTICS_URL,
+            "resolucao": "área (ha) por classe, bioma, estado e município",
+            "crs": "não aplicável",
+            "arquivo_local": "pendente (planilha informada: MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY.xlsx)",
         },
         {
             "dado": "Malha municipal IBGE 2019",
@@ -209,30 +221,104 @@ def write_data_sources():
         "Nota técnica INPE sobre PRODES Cerrado 2020: https://www.inpe.br/noticias/noticia.php?Cod_Noticia=5643. "
         "A fonte oficial consultada é uma página HTML; não foi localizado PDF para baixar.",
     )
+    provenance.log_decision(
+        7,
+        "Planilha informada: `MAPBIOMAS_BRAZIL-COL.11-BIOME_STATE_MUNICIPALITY.xlsx`, v1, publicada em "
+        "2026-08-12, aba `COVERAGE_11`; validar as colunas `biome`, `geocode`, `class` e `y2025`. "
+        "A [página oficial de estatísticas](https://brasil.mapbiomas.org/downloads/estatisticas/) lista a "
+        "tabela de biomas, estados e municípios e aponta para "
+        "https://drive.google.com/uc?id=1otOqymHuixvkRGVl65zTTNyfaHo46Gqk&export=download.",
+    )
+    provenance.log_decision(
+        7,
+        "Orçamento PSA não recalculado: `src/pes_budget_hotspots.py` e a regra/taxas de elegibilidade não "
+        "estão disponíveis; nenhum critério foi presumido.",
+    )
     return out
 
 
-def note_block5_missing_source():
+def write_block5_status():
     c11_dir = config.MAPBIOMAS_C11_DIR
-    c11_files = [path for path in c11_dir.glob("*") if path.is_file()] if c11_dir.exists() else []
+    expected_paths = {
+        year: c11_dir / config.MAPBIOMAS_C11_RASTER_PATTERN.format(year=year)
+        for year in config.MAPBIOMAS_C11_YEARS
+    }
+    found = {
+        year: path for year, path in expected_paths.items() if path.is_file()
+    }
+    raster_metadata = []
+    for year, path in found.items():
+        import rasterio
+
+        with rasterio.open(path) as raster:
+            unit = (
+                raster.crs.linear_units
+                if raster.crs and raster.crs.is_projected
+                else "graus"
+            )
+            raster_metadata.append(
+                {
+                    "ano": year,
+                    "arquivo": path.name,
+                    "crs": raster.crs.to_string() if raster.crs else "desconhecido",
+                    "resolucao": [abs(value) for value in raster.res],
+                    "unidade_resolucao": unit,
+                    "transform": list(raster.transform),
+                    "largura": raster.width,
+                    "altura": raster.height,
+                    "bandas": raster.count,
+                    "dtype": list(raster.dtypes),
+                    "tags": raster.tags(),
+                }
+            )
+    crs_values = {item["crs"] for item in raster_metadata}
+    missing_years = sorted(set(expected_paths) - set(found))
+    if not raster_metadata:
+        c11_crs = "desconhecido; sem GeoTIFF local"
+        c11_resolution = "30 m nominal; pixel exportado ainda não conferido"
+    else:
+        c11_crs = next(iter(crs_values)) if len(crs_values) == 1 else "CRS divergente entre rasters"
+        resolution_values = {tuple(item["resolucao"]) for item in raster_metadata}
+        resolution_units = {item["unidade_resolucao"] for item in raster_metadata}
+        if len(resolution_values) == 1 and len(resolution_units) == 1:
+            unit = next(iter(resolution_units))
+            c11_resolution = (
+                " × ".join(f"{value:g}" for value in next(iter(resolution_values)))
+                + f" {unit}"
+            )
+        else:
+            c11_resolution = "resoluções divergentes entre rasters"
+    if missing_years:
+        download_status = (
+            "exportação pendente; faltam todos os anos 2020–2025"
+            if len(missing_years) == len(expected_paths)
+            else f"exportação parcial; faltam anos {missing_years}"
+        )
+    else:
+        download_status = "GeoTIFFs 2020–2025 detectados"
     status = {
-        "colecao": "MapBiomas Brasil Coleção 11",
+        "colecao": "MapBiomas Brasil Coleção 11.0",
         "resolucao_produto": "30 m",
         "url_pagina_oficial": "https://brasil.mapbiomas.org/downloads/baixe-mapas-recortados-geotiff-via-google-earth-engine/",
-        "status_download": "não baixado; diretório local sem rasters C11",
-        "versao_especifica": "desconhecida",
-        "data_download": "não aplicável",
-        "crs": "desconhecido",
-        "tamanho_pixel": "30 m (resolução nominal do produto)",
-        "arquivos_detectados": [path.name for path in c11_files],
-        "padrao_local_configurado_pendente_de_confirmacao": config.MAPBIOMAS_C11_RASTER_PATTERN,
+        "url_toolkit_gee": C11_TOOLKIT_URL,
+        "asset_id": C11_ASSET_ID,
+        "versao_asset": "v3",
+        "data_publicacao_colecao": "2026-08-12",
+        "versao_toolkit": "2.3.0",
+        "status_download": download_status,
+        "data_download": "pendente; preencher com a data real do download",
+        "crs": c11_crs,
+        "tamanho_pixel": c11_resolution,
+        "anos_esperados": list(config.MAPBIOMAS_C11_YEARS),
+        "anos_ausentes": missing_years,
+        "rasters": raster_metadata,
+        "padrao_exportacao_toolkit": config.MAPBIOMAS_C11_RASTER_PATTERN,
+        "fonte_nomenclatura": "https://github.com/mapbiomas/user-toolkit/blob/master/core/v1/export.js",
     }
     provenance.write_versions(5, extra={"mapbiomas_c11": status})
     provenance.log_decision(
         5,
-        "Bloqueio: os GeoTIFFs C11 2020–2025 não estão no diretório local configurado. "
-        "A página oficial confirma o toolkit de exportação, mas o asset/versão/CRS dos rasters ainda não foi confirmado; "
-        "não foi presumido o nome dos arquivos nem uma URL direta.",
+        f"Status do diretório C11: {download_status}.",
     )
     provenance.log_decision(
         5,
@@ -247,7 +333,7 @@ def main(command="block7"):
         write_sequences()
         write_data_sources()
     elif command == "block5-status":
-        note_block5_missing_source()
+        write_block5_status()
     else:
         raise SystemExit(f"Comando desconhecido: {command}")
 
