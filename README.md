@@ -195,6 +195,19 @@ Ordem: 1 → 2; `hex_grid` → `hex_gi` e métricas; 5 independe dos demais até
 tabelas. Testes: `python -m pytest tests`. Panorama dos resultados e mapa das
 pastas versionadas: [docs/resultados_revisao.md](docs/resultados_revisao.md).
 
+Entregas complementares da rodada:
+
+```powershell
+python -m src.review_deliverables block7
+python -m src.review_deliverables block5-status
+python -m src.article_figures
+```
+
+O bloco 7 usa as trajetórias de `bloco2/nucleo_2021_2025/`; as figuras do artigo
+leem os resultados dos blocos 1–4 e gravam em `output/revisao_parecer/figuras_artigo/`.
+`block5-status` registra metadados pendentes sem tratar o padrão de nome atual
+dos rasters como confirmado.
+
 ## Saídas (pasta `output/`)
 
 - `municipios_hotspots_cerrado.geojson` / `.csv`: um registro por município

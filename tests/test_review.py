@@ -15,6 +15,8 @@ from src import (
     landscape_analysis as la,
     landscape_metrics as lm,
     mapbiomas_legend_c11 as legend,
+    pixel_analysis,
+    review_deliverables,
     size_destination_analyses as sda,
 )
 
@@ -121,7 +123,22 @@ def test_c11_legend_codes():
     assert legend.label_for_code(39) == legend.LABEL_SOY
     assert legend.label_for_code(41) == legend.LABEL_TEMPORARY
     assert legend.label_for_code(21) == legend.LABEL_MOSAIC
-    assert legend.label_for_code(3) == legend.LABEL_NATURAL
+    for code in (3, 6, 4, 7, 5, 49, 12, 77, 11, 84, 50, 32, 29):
+        assert legend.label_for_code(code) == legend.LABEL_NATURAL
+    for code in (36, 46, 47, 35, 48):
+        assert legend.label_for_code(code) == legend.LABEL_PERENNIAL
+
+
+def test_c11_years_include_2020_and_cover_through_2025():
+    assert config.MAPBIOMAS_C11_YEARS == tuple(range(2020, 2026))
+
+
+def test_sequence_codes_and_typology_follow_pixel_rules():
+    assert review_deliverables.sequence_label(0, 1, 0) == "N-A-N"
+    result = pixel_analysis.typology(
+        np.array([0]), np.array([1]), np.array([0]), np.array([False])
+    )
+    assert pixel_analysis.TYPE_LABELS[result[0]] == "Conversão no ano da detecção"
 
 
 def _write_raster(path, array, transform):
